@@ -7,7 +7,7 @@ The program is designed to help people with dementia who may experience difficul
 
 **Commands**
 
-The program includes these commands:
+The program includes these commands: 
 * /mkcat       - Allows users to create categories to help organized their personal items or belongings are. 
 * /mkloc       - Allows users to save information about where they keep their belongings, making it easier to remember where they placed things. 
 * /open        - Allows users to view the information stored inside a particular category
