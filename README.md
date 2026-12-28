@@ -3,6 +3,7 @@
 
 The program is designed to help people with dementia who may experience difficulties remembering people, keeping track of their belongings, and recalling where they placed certain items. 
 
+**View the Programcode file to see the source code of my program.**
 
 **Commands**
 
